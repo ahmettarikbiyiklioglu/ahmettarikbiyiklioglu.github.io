@@ -10,15 +10,19 @@ My research interests are comparative social policy; welfare states and policy c
 
 ## Dissertation
 
-*Politics of Reform Design: Trade-Offs and Conditional Support for Social Investment in Turkey* (working title). Supervised by Assoc. Prof. H. Tolga Bölükbaşı, Bilkent University. The dissertation studies how social investment reforms are designed in Turkey, the trade-offs built into them, and the conditions under which they attract political support.
+*Politics of Reform Design: Trade-Offs and Conditional Support for Social Investment in Turkey* (working title), supervised by Assoc. Prof. H. Tolga Bölükbaşı, Bilkent University. I study how social investment reforms are designed in Turkey, the trade-offs built into them, and the conditions under which they attract political support.
 
 ## Policy capacity and advisory systems
 
-With H. Tolga Bölükbaşı I examine how states build the capacity to design and deliver policy. Our article [The Crowding-In Effect](https://doi.org/10.1080/25741292.2026.2710926) (*Policy Design and Practice*, 2026) argues that technical assistance expands policy advisory systems and builds policy capacity. A second paper, *Recasting Policy Capacity Measurement for Societal Challenges: Pivotal Actors, Subsystems, and Configurations*, is forthcoming in *Policy and Society*. Related conference work covers policy integration and the EU's governance transfer to pre-accession states. Work presented at COP31 in Antalya in November 2026 asks whether green jobs can be decent jobs in Türkiye and how policy integration can support a just transition in seasonal agriculture.
+With H. Tolga Bölükbaşı, I examine how states build the capacity to design and deliver policy. In [The Crowding-In Effect](https://doi.org/10.1080/25741292.2026.2710926) (*Policy Design and Practice*, 2026), we argue, contrary to some accounts in the literature, that technical assistance expands policy advisory systems and builds policy capacity.
+
+In related conference papers, I work on policy integration and the EU's governance transfer to pre-accession states. At COP31 in Antalya in November 2026, my co-authors and I asked whether green jobs can be decent jobs in Türkiye and how policy integration can support a just transition in seasonal agriculture.
 
 ## Disability policy and social investment
 
-My M.A. thesis, *Some Disabilities Are More Deserving: The Case of Assistive Technology Policies in the US and Türkiye*, compared assistive technology policies in the United States and Türkiye and asked why some disabilities are treated as more deserving than others. Later work with H. Tolga Bölükbaşı extended the comparison to veterans and civilians, to Germany, and to disability policy more broadly. In 2026 I authored a thematic research paper for the EU-funded EESP SOP project that assesses Turkey's disability policy portfolio through the social investment framework, maps policy instruments across ministries by social investment function, and proposes a three-part policy roadmap on spending architecture, school-to-work transitions and labor market access.
+In my M.A. project, I compared assistive technology policies in the United States and Türkiye and asked why some disabilities are treated as more deserving than others. At later conferences, I tested whether this pattern holds in Germany, added as a shadow case, and across different time periods.
+
+In 2026, I authored a thematic research paper for the Ministry of Labour and Social Security. I analyzed Turkey's disability policy portfolio through the social investment framework, mapped policy instruments across ministries, and proposed a policy roadmap on spending architecture, school-to-work transitions, and labor market access.
 
 ## Collaborative and applied projects
 
@@ -30,4 +34,4 @@ My M.A. thesis, *Some Disabilities Are More Deserving: The Case of Assistive Tec
 
 ## Methods
 
-Comparative case studies, qualitative content analysis, elite interviews, social network analysis and survey analysis in R, with training in vignette and conjoint survey experiments. Methods training from the ICPSR Summer Program in Quantitative Methods (2025), the ECPR Introduction to R course (2024) and the survey experiments training at Bilkent University (2024).
+I combine comparative case studies with configurational approaches, mainly fuzzy-set qualitative comparative analysis (fsQCA). I also use qualitative content analysis, elite interviews, and survey data analysis.
