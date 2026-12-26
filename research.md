@@ -22,6 +22,7 @@ My M.A. thesis, *Some Disabilities Are More Deserving: The Case of Assistive Tec
 
 ## Collaborative and applied projects
 
+- **Policy Capacity in Addressing Societal Challenges: The Case of Türkiye** (2026–present), TÜBİTAK 1001, project 126R028. PI: H. Tolga Bölükbaşı.
 - **Bilkent–Bremen Research Lab for Welfare Policies** (2024–2026), funded jointly by TÜBİTAK and DAAD under program 2531. PI: H. Tolga Bölükbaşı; Co-PI: Kerem Gabriel Öktem, SOCIUM, University of Bremen.
 - **Policy Integration in Working Life** (2023–2024), TÜBİTAK 3005, PI: H. Tolga Bölükbaşı. Semi-structured elite interviews, social network analysis in R and qualitative content analysis in MAXQDA.
 - **ILO–IOM household survey after the February 2023 earthquakes** (2024). Co-conducted the univariate and bivariate analysis and co-authored the resulting report, [One Year After](https://turkiye.iom.int/sites/g/files/tmzbdl1061/files/documents/2024-10/household-survey-report.pdf), with policy recommendations for national and local policymakers.
