@@ -12,7 +12,7 @@ permalink: /
 PhD candidate, Political Science and Public Administration, Bilkent University
 {: .subtitle}
 
-I am a PhD candidate in the Department of Political Science and Public Administration at Bilkent University, Ankara. I work on comparative social policy and public administration, with a focus on welfare states, policy capacity and social investment. My dissertation, provisionally titled *Politics of Reform Design: Trade-Offs and Conditional Support for Social Investment in Turkey*, examines the politics of social investment reform in Turkey.
+I work on comparative social policy and public administration, with a focus on welfare states, policy capacity, and social investment. My dissertation, provisionally titled *Politics of Reform Design: Trade-Offs and Conditional Support for Social Investment in Turkey*, examines the politics of social investment reform in Turkey.
 
 With H. Tolga Bölükbaşı I study how policy capacity is built and measured, including the role of technical assistance and policy advisory systems. Our [article on the crowding-in effect](https://doi.org/10.1080/25741292.2026.2710926) appeared in *Policy Design and Practice* in 2026, and a second paper on [measuring policy capacity for societal challenges]({{ '/publications/' | relative_url }}) is forthcoming in *Policy and Society*.
 
