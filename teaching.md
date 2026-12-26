@@ -6,8 +6,6 @@ permalink: /teaching/
 
 # Teaching
 
-All teaching is in the Department of Political Science and Public Administration at Bilkent University.
-
 ## Instructor
 
 <div class="rows">

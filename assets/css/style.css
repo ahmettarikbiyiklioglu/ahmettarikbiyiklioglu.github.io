@@ -12,30 +12,32 @@
   src: url("../fonts/texgyrepagella-bolditalic.woff2") format("woff2"); }
 
 /* ------------------------------------------------------------------
-   Palette. Change these six values and nothing else moves.
+   Theme: ivory and ink. Change the values here and nothing else moves.
    ------------------------------------------------------------------ */
 :root {
-  --navy: #14213D;        /* name, headings, active nav, rules */
-  --navy-deep: #0B1730;   /* dark-mode background */
+  --navy: #14213D;        /* name, headings, active nav */
   --link: #1F4E8C;        /* links, hover */
-  --text: #1A1A1A;        /* body text */
-  --muted: #6B7280;       /* dates, venues, affiliations */
-  --bg: #FFFFFF;          /* page background */
-  --rule: #E5E7EB;        /* hairlines */
+  --accent: #14213D;      /* line under the active menu item */
+  --text: #22242A;        /* body text */
+  --muted: #666A73;       /* dates, venues, affiliations */
+  --bg: #FBF9F4;          /* page background */
+  --rule: #E4DFD3;        /* hairlines */
 
   --font: "TeX Gyre Pagella", "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", Georgia, serif;   /* text and headings */
+  --prose: 41rem;         /* paragraph width, about 80 characters a line */
   --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;   /* menu, dates, labels, footer */
-  --measure: 56rem;       /* content width on desktop; phones use the full screen regardless */
+  --measure: 52rem;       /* content width on desktop; phones use the full screen regardless */
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --navy: #C9D6EE;
-    --link: #8FB4EA;
-    --text: #E6EAF2;
-    --muted: #9AA6BC;
-    --bg: #0B1730;
-    --rule: #22304F;
+    --navy: #E9E4D8;
+    --link: #9DBDE8;
+    --accent: #9DBDE8;
+    --text: #DDD9CF;
+    --muted: #A09C92;
+    --bg: #16181D;
+    --rule: #30333B;
   }
 }
 
@@ -52,9 +54,11 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: var(--font);
-  font-size: 1.1875rem;
-  line-height: 1.6;
+  font-size: 1.09375rem;
+  line-height: 1.62;
   font-kerning: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 a {
@@ -71,9 +75,9 @@ h1, h2, h3 {
   font-weight: 700;
   line-height: 1.25;
 }
-h1 { font-size: 1.9rem; margin: 0 0 1rem; }
+h1 { font-weight: 400; font-size: 1.85rem; margin: 0 0 1rem; }
 h1.name { margin-bottom: 0.35rem; }
-h2 { font-size: 1.3rem; margin: 2.25rem 0 0.75rem; }
+h2 { font-size: 1.2rem; margin: 2.25rem 0 0.75rem; }
 h3 { font-size: 1.08rem; margin: 1.5rem 0 0.35rem; }
 h2 + h3 { margin-top: 0.75rem; }
 
@@ -104,24 +108,24 @@ li { margin-bottom: 0.3rem; }
 
 .site-name {
   color: var(--navy);
-  font-weight: 700;
-  font-size: 1.2rem;
+  font-weight: 400;
+  font-size: 1.15rem;
   text-decoration: none;
   white-space: nowrap;
 }
 .site-name:hover { color: var(--link); }
 
-.site-nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-left: auto; }
 .site-nav a {
   font-family: var(--font-ui);
   color: var(--muted);
   font-size: 0.92rem;
   text-decoration: none;
   padding: 0.15rem 0;
-  border-bottom: 2px solid transparent;
+  border-bottom: 1px solid transparent;
 }
 .site-nav a:hover { color: var(--navy); }
-.site-nav a.active { color: var(--navy); border-bottom-color: var(--navy); }
+.site-nav a.active { color: var(--navy); border-bottom-color: var(--accent); }
 
 /* ------------------------------------------------------------------
    Content
@@ -132,9 +136,13 @@ li { margin-bottom: 0.3rem; }
   padding: 2.25rem 0 3rem;
 }
 
+/* Paragraphs and bulleted lists stop at a comfortable line length */
+.content > p,
+.content > ul:not(.contact):not(.pub-list) { max-width: var(--prose); }
+
 .subtitle {
   color: var(--muted);
-  font-size: 1.1rem;
+  font-size: 1.03rem;
   font-style: italic;
   margin: 0 0 1.5rem;
 }
@@ -149,27 +157,25 @@ li { margin-bottom: 0.3rem; }
   display: block;
 }
 
+.portrait img { display: block; width: 100%; height: auto; border-radius: 6px; }
+
 .contact {
   list-style: none;
   padding: 0;
   margin: 1.5rem 0 0;
   border-top: 1px solid var(--rule);
   padding-top: 1rem;
-  font-size: 1.05rem;
+  font-size: 1rem;
 }
 .contact li { margin: 0.2rem 0; }
 .contact .label { font-family: var(--font-ui); font-size: 0.85rem; color: var(--muted); display: inline-block; min-width: 5.5rem; }
 
-/* Publications and talks: hanging-indent entries */
+/* Publications and talks: title on its own line, details beneath */
 .pub-list { list-style: none; padding: 0; margin: 0 0 1.5rem; }
-.pub-list li {
-  margin: 0 0 1rem;
-  padding-left: 1.5rem;
-  text-indent: -1.5rem;
-}
-.pub-list .title { font-weight: 400; }
+.pub-list li { margin: 0 0 1.15rem; max-width: 44rem; line-height: 1.5; }
+.pub-list .title { display: block; color: var(--navy); font-size: 1.06em; }
+.pub-list .detail { display: block; color: var(--muted); font-size: 0.95em; margin-top: 0.1rem; }
 .pub-list .venue { font-style: italic; }
-.pub-list .meta { color: var(--muted); }
 .pub-list .links { white-space: nowrap; }
 .pub-list .links a { margin-left: 0.35rem; font-family: var(--font-ui); font-size: 0.82rem; }
 
@@ -183,7 +189,7 @@ li { margin-bottom: 0.3rem; }
 }
 .row .when { font-family: var(--font-ui); color: var(--muted); font-size: 0.88rem; padding-top: 0.3rem; }
 .row .what p { margin: 0; }
-.row .what .sub { color: var(--muted); font-size: 1.02rem; }
+.row .what .sub { color: var(--muted); font-size: 0.98rem; }
 
 .button {
   display: inline-block;
@@ -218,9 +224,9 @@ li { margin-bottom: 0.3rem; }
 @media (max-width: 640px) {
   body { font-size: 1.0625rem; }
   .site-header { padding-top: 1.25rem; }
-  .site-nav { gap: 0 0.9rem; }
+  .site-nav { gap: 0 0.9rem; margin-left: 0; }
   .site-nav a { font-size: 0.86rem; }
-  .site-name { font-size: 1.1rem; }
+
   .portrait { float: none; width: 160px; margin: 0 0 1.25rem; }
   .row { grid-template-columns: 1fr; gap: 0; margin-bottom: 0.9rem; }
   .pub-list .links { white-space: normal; }
