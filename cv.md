@@ -6,7 +6,7 @@ permalink: /cv/
 
 # Curriculum Vitae
 
-<a class="button" href="{{ '/assets/pdf/CV_Biyiklioglu.pdf' | relative_url }}">View full CV</a> <span class="button-note">PDF, December 2026</span>
+<a class="button" href="{{ '/assets/pdf/CV_Biyiklioglu.pdf' | relative_url }}">View full CV (December 2026)</a>
 
 ## Education
 

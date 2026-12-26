@@ -202,7 +202,6 @@ li { margin-bottom: 0.3rem; }
   text-decoration: none;
   margin: 0.25rem 0 1.5rem;
 }
-.button-note { color: var(--muted); font-size: 0.95rem; margin-left: 0.6rem; }
 .button:hover { background: var(--navy); color: var(--bg); }
 
 /* ------------------------------------------------------------------
