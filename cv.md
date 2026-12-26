@@ -56,6 +56,23 @@ permalink: /cv/
   </div>
 </div>
 
+## Research experience
+
+<div class="rows">
+  <div class="row">
+    <div class="when">2026–present</div>
+    <div class="what"><p>Scholarship Holder, Policy Capacity in Addressing Societal Challenges: The Case of Türkiye, TÜBİTAK 1001 (126R028)</p></div>
+  </div>
+  <div class="row">
+    <div class="when">2024–2026</div>
+    <div class="what"><p>Scholarship Holder, Bilkent–Bremen Research Lab for Welfare Policies</p></div>
+  </div>
+  <div class="row">
+    <div class="when">2023–2024</div>
+    <div class="what"><p>Scholarship Holder, Policy Integration in Working Life, TÜBİTAK 3005</p></div>
+  </div>
+</div>
+
 ## Fellowships, grants and awards
 
 <div class="rows">
