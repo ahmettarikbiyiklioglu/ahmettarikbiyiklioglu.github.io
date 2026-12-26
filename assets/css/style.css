@@ -1,4 +1,17 @@
 /* ------------------------------------------------------------------
+   Typeface: TeX Gyre Pagella (Palatino), the same face as the CV.
+   Self-hosted from assets/fonts; GUST Font License alongside.
+   ------------------------------------------------------------------ */
+@font-face { font-family: "TeX Gyre Pagella"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("../fonts/texgyrepagella-regular.woff2") format("woff2"); }
+@font-face { font-family: "TeX Gyre Pagella"; font-weight: 400; font-style: italic; font-display: swap;
+  src: url("../fonts/texgyrepagella-italic.woff2") format("woff2"); }
+@font-face { font-family: "TeX Gyre Pagella"; font-weight: 700; font-style: normal; font-display: swap;
+  src: url("../fonts/texgyrepagella-bold.woff2") format("woff2"); }
+@font-face { font-family: "TeX Gyre Pagella"; font-weight: 700; font-style: italic; font-display: swap;
+  src: url("../fonts/texgyrepagella-bolditalic.woff2") format("woff2"); }
+
+/* ------------------------------------------------------------------
    Palette. Change these six values and nothing else moves.
    ------------------------------------------------------------------ */
 :root {
@@ -10,7 +23,8 @@
   --bg: #FFFFFF;          /* page background */
   --rule: #E5E7EB;        /* hairlines */
 
-  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font: "TeX Gyre Pagella", "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", Georgia, serif;   /* text and headings */
+  --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;   /* menu, dates, labels, footer */
   --measure: 56rem;       /* content width on desktop; phones use the full screen regardless */
 }
 
@@ -38,9 +52,9 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: var(--font);
-  font-size: 1.0625rem;
-  line-height: 1.65;
-  -webkit-font-smoothing: antialiased;
+  font-size: 1.1875rem;
+  line-height: 1.6;
+  font-kerning: normal;
 }
 
 a {
@@ -54,14 +68,13 @@ a:hover { color: var(--navy); text-decoration-color: currentColor; }
 
 h1, h2, h3 {
   color: var(--navy);
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1.25;
-  letter-spacing: -0.01em;
 }
-h1 { font-size: 1.75rem; margin: 0 0 1rem; }
+h1 { font-size: 1.9rem; margin: 0 0 1rem; }
 h1.name { margin-bottom: 0.35rem; }
-h2 { font-size: 1.2rem; margin: 2.25rem 0 0.75rem; }
-h3 { font-size: 1rem; margin: 1.5rem 0 0.35rem; }
+h2 { font-size: 1.3rem; margin: 2.25rem 0 0.75rem; }
+h3 { font-size: 1.08rem; margin: 1.5rem 0 0.35rem; }
 h2 + h3 { margin-top: 0.75rem; }
 
 p { margin: 0 0 1rem; }
@@ -91,9 +104,8 @@ li { margin-bottom: 0.3rem; }
 
 .site-name {
   color: var(--navy);
-  font-weight: 600;
-  font-size: 1.05rem;
-  letter-spacing: 0.01em;
+  font-weight: 700;
+  font-size: 1.2rem;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -101,8 +113,9 @@ li { margin-bottom: 0.3rem; }
 
 .site-nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
 .site-nav a {
+  font-family: var(--font-ui);
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   text-decoration: none;
   padding: 0.15rem 0;
   border-bottom: 2px solid transparent;
@@ -121,7 +134,8 @@ li { margin-bottom: 0.3rem; }
 
 .subtitle {
   color: var(--muted);
-  font-size: 1.02rem;
+  font-size: 1.1rem;
+  font-style: italic;
   margin: 0 0 1.5rem;
 }
 
@@ -141,10 +155,10 @@ li { margin-bottom: 0.3rem; }
   margin: 1.5rem 0 0;
   border-top: 1px solid var(--rule);
   padding-top: 1rem;
-  font-size: 0.97rem;
+  font-size: 1.05rem;
 }
 .contact li { margin: 0.2rem 0; }
-.contact .label { color: var(--muted); display: inline-block; min-width: 5.5rem; }
+.contact .label { font-family: var(--font-ui); font-size: 0.85rem; color: var(--muted); display: inline-block; min-width: 5.5rem; }
 
 /* Publications and talks: hanging-indent entries */
 .pub-list { list-style: none; padding: 0; margin: 0 0 1.5rem; }
@@ -153,11 +167,11 @@ li { margin-bottom: 0.3rem; }
   padding-left: 1.5rem;
   text-indent: -1.5rem;
 }
-.pub-list .title { font-weight: 500; }
+.pub-list .title { font-weight: 400; }
 .pub-list .venue { font-style: italic; }
 .pub-list .meta { color: var(--muted); }
 .pub-list .links { white-space: nowrap; }
-.pub-list .links a { margin-left: 0.35rem; font-size: 0.92rem; }
+.pub-list .links a { margin-left: 0.35rem; font-family: var(--font-ui); font-size: 0.82rem; }
 
 /* CV and teaching: definition-style rows */
 .rows { margin: 0 0 1.25rem; }
@@ -167,9 +181,9 @@ li { margin-bottom: 0.3rem; }
   gap: 0 1rem;
   margin-bottom: 0.6rem;
 }
-.row .when { color: var(--muted); font-size: 0.95rem; padding-top: 0.1rem; }
+.row .when { font-family: var(--font-ui); color: var(--muted); font-size: 0.88rem; padding-top: 0.3rem; }
 .row .what p { margin: 0; }
-.row .what .sub { color: var(--muted); font-size: 0.95rem; }
+.row .what .sub { color: var(--muted); font-size: 1.02rem; }
 
 .button {
   display: inline-block;
@@ -177,7 +191,8 @@ li { margin-bottom: 0.3rem; }
   color: var(--navy);
   border-radius: 4px;
   padding: 0.4rem 0.85rem;
-  font-size: 0.95rem;
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
   text-decoration: none;
   margin: 0.25rem 0 1.5rem;
 }
@@ -191,8 +206,9 @@ li { margin-bottom: 0.3rem; }
   margin: 0 auto;
   padding: 1.25rem 0 2.5rem;
   border-top: 1px solid var(--rule);
+  font-family: var(--font-ui);
   color: var(--muted);
-  font-size: 0.88rem;
+  font-size: 0.82rem;
 }
 .site-footer p { margin: 0; }
 
@@ -200,10 +216,11 @@ li { margin-bottom: 0.3rem; }
    Small screens
    ------------------------------------------------------------------ */
 @media (max-width: 640px) {
-  body { font-size: 1rem; }
+  body { font-size: 1.0625rem; }
   .site-header { padding-top: 1.25rem; }
   .site-nav { gap: 0 0.9rem; }
-  .site-nav a { font-size: 0.9rem; }
+  .site-nav a { font-size: 0.86rem; }
+  .site-name { font-size: 1.1rem; }
   .portrait { float: none; width: 160px; margin: 0 0 1.25rem; }
   .row { grid-template-columns: 1fr; gap: 0; margin-bottom: 0.9rem; }
   .pub-list .links { white-space: normal; }

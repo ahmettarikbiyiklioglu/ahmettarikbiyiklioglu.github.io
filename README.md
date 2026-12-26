@@ -13,6 +13,7 @@ GitHub Pages builds it with Jekyll on every push to `main`; nothing needs to be 
 | Change courses | `teaching.md` |
 | Replace the CV | overwrite `assets/pdf/CV_Biyiklioglu.pdf` and update the month in `cv.md` and `index.md` |
 | Replace the photo | overwrite `assets/img/biyiklioglu.jpg` (4:5 portrait, about 720 by 900 pixels) |
+| Change the typeface | `--font` and the `@font-face` block at the top of `assets/css/style.css`; font files in `assets/fonts` (TeX Gyre Pagella, GUST Font License) |
 | Change colors | the six values at the top of `assets/css/style.css` |
 | Add or reorder a menu item | `nav` in `_config.yml` |
 
