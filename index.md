@@ -12,11 +12,11 @@ permalink: /
 PhD candidate, Political Science and Public Administration, Bilkent University
 {: .subtitle}
 
-I work on comparative social policy and public administration, with a focus on welfare states, policy capacity, and social investment. My dissertation, provisionally titled *Politics of Reform Design: Trade-Offs and Conditional Support for Social Investment in Turkey*, examines the politics of social investment reform in Turkey.
+I work on comparative social policy and public administration, with a focus on welfare states, policy capacity, and social investment. My dissertation, provisionally titled *Politics of Reform Design: Trade-Offs and Conditional Support for Social Investment in Turkey*, examines how social investment reforms are designed in Turkey and the conditions under which they attract political support.
 
 With H. Tolga Bölükbaşı I study how policy capacity is built and measured, including the role of technical assistance and policy advisory systems. Our [article on the crowding-in effect](https://doi.org/10.1080/25741292.2026.2710926) appeared in *Policy Design and Practice* in 2026, and a second paper on [measuring policy capacity for societal challenges]({{ '/publications/' | relative_url }}) is forthcoming in *Policy and Society*.
 
-Alongside academic work, I have carried out applied research for the International Labour Organization, for Turkey's Ministry of Labour and Social Security, and for the TURKMOD microsimulation project. My M.A. thesis compared assistive technology policies in the United States and Türkiye, and disability policy remains a central strand of my research. I hold B.A. and M.A. degrees in Political Science and Public Administration from Bilkent University.
+Alongside academic work, I have carried out applied research for the International Labour Organization, for Turkey's Ministry of Labour and Social Security, and for the TURKMOD microsimulation project. My M.A. thesis compared assistive technology policies in the United States and Türkiye, and disability policy remains a central strand of my research.
 
 <ul class="contact">
   <li><span class="label">Email</span> <a href="mailto:a.biyiklioglu@bilkent.edu.tr">a.biyiklioglu@bilkent.edu.tr</a></li>
