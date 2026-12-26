@@ -16,7 +16,7 @@ I work on comparative social policy and public administration, with a focus on w
 
 With H. Tolga Bölükbaşı I study how policy capacity is built and measured, including the role of technical assistance and policy advisory systems. Our [article on the crowding-in effect](https://doi.org/10.1080/25741292.2026.2710926) appeared in *Policy Design and Practice* in 2026, and a second paper on [measuring policy capacity for societal challenges]({{ '/publications/' | relative_url }}) is forthcoming in *Policy and Society*.
 
-Alongside academic work, I have carried out applied research for the International Labour Organization, for Turkey's Ministry of Labour and Social Security, and for the TURKMOD microsimulation project. My M.A. thesis compared assistive technology policies in the United States and Türkiye, and disability policy remains a central strand of my research.
+Alongside academic work, I have carried out applied research for the International Labour Organization and Turkey's Ministry of Labour and Social Security. My M.A. thesis compared assistive technology policies in the United States and Türkiye, and disability policy remains a central strand of my research.
 
 <ul class="contact">
   <li><span class="label">Email</span> <a href="mailto:a.biyiklioglu@bilkent.edu.tr">a.biyiklioglu@bilkent.edu.tr</a></li>
