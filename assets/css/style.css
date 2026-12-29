@@ -244,7 +244,10 @@ li { margin-bottom: 0.3rem; }
   .site-nav { gap: 0 0.9rem; margin-left: 0; }
   .site-nav a { font-size: 0.97rem; }
 
-  .portrait { float: none; width: 160px; margin: 0 0 1.25rem; }
+  /* Small portrait beside the name; the text starts below both */
+  .portrait { width: 110px; margin: 0.2rem 0 1.25rem 1.25rem; }
+  .about-text .subtitle { margin-bottom: 1.25rem; line-height: 1.45; }
+  .about-text .subtitle + p { clear: right; }
   .row { grid-template-columns: 1fr; gap: 0; margin-bottom: 0.9rem; }
   .pub-list .links { white-space: normal; }
 }
