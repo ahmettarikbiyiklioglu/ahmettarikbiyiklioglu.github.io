@@ -167,8 +167,25 @@ li { margin-bottom: 0.3rem; }
   padding-top: 1rem;
   font-size: 1rem;
 }
-.contact li { margin: 0.2rem 0; }
-.contact .label { font-family: var(--font-ui); font-size: 0.97rem; color: var(--muted); display: inline-block; min-width: 5.5rem; }
+.contact li { margin: 0.2rem 0; display: flex; align-items: baseline; }
+.contact .label { flex: none; font-family: var(--font-ui); font-size: 0.97rem; color: var(--muted); display: inline-block; min-width: 5.5rem; }
+
+/* About page on wide screens: text left, portrait with contact details right */
+@media (min-width: 760px) {
+  .about {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 12.5rem;
+    grid-template-rows: auto 1fr;
+    column-gap: 3rem;
+    align-items: start;
+  }
+  .about-text { grid-column: 1; grid-row: 1 / span 2; }
+  .about-text > :last-child { margin-bottom: 0; }
+  .about .portrait { grid-column: 2; grid-row: 1; float: none; width: 100%; margin: 0.25rem 0 1.25rem; }
+  .about .contact { grid-column: 2; grid-row: 2; margin: 0; padding: 0; border: 0; font-size: 0.95rem; line-height: 1.4; }
+  .about .contact li { display: block; margin: 0 0 0.6rem; }
+  .about .contact .label { display: block; font-size: 0.88rem; }
+}
 
 /* Publications and talks: title on its own line, details beneath */
 .pub-list { list-style: none; padding: 0; margin: 0 0 1.5rem; }
