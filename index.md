@@ -4,7 +4,7 @@ title: About
 permalink: /
 ---
 
-<figure class="portrait"><img src="{{ '/assets/img/biyiklioglu.jpg' | relative_url }}" alt="Ahmet Tarık Bıyıklıoğlu" width="720" height="900"></figure>
+<figure class="portrait"><img src="{{ '/assets/img/biyiklioglu.jpg' | relative_url }}" alt="Ahmet Tarık Bıyıklıoğlu" width="800" height="800"></figure>
 
 # Ahmet Tarık Bıyıklıoğlu
 {: .name}
